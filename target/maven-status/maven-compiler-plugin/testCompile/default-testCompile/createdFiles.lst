@@ -1,0 +1,8 @@
+base\BaseTest.class
+tests\EndToEndTest.class
+utility\ExtentReportManager.class
+pages\ProductDetailsPage.class
+utility\ConfigReader.class
+pages\CartPage.class
+pages\HomePage.class
+utility\BrowserFactory.class
